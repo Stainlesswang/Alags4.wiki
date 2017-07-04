@@ -57,6 +57,7 @@ public static void main(String[] args)
     }
 ```
 **原理：**
+![二分法原理图](http://img.blog.csdn.net/20170704122032385?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvcXFfMzYyODUxMjQ=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 二分法超找就是取中间的值，来做比较，判断大小后缩小查找范围，一步一步采用递归实现查找出对应的下标，如果没有就跳出循环，返回-1.
 二分的核心就是一直不断的分成两份，来缩小范围。应用场景可以设定好白名单，然后可以查找出不在白名单里边的数据来过滤数据。例如银行账户通常是百万级别的，采用二分查找就会提高很大的效率！
 
