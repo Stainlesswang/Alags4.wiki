@@ -41,7 +41,7 @@ public static void main(String[] args)
               StdOut.println(key);
 }}
 ```
-递归实现防范如下：
+递归实现方法如下：
 ```java
 //  二分查找的递归实现
     public static int rank1(int key, int[] a)
